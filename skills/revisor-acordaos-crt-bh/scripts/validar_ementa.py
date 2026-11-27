@@ -154,7 +154,7 @@ def validate_ementa(text: str):
         # Final level check (outcome)
         if levels and len(levels) >= 2:
             last_lvl = levels[-1].upper()
-            has_outcome = any(k in last_lvl for k in ["PROVIDO", "DESPROVIDO", "MANTIDA", "REFORMADA", "CONHECIDO", "EXTINTO"])
+            has_outcome = any(k in last_lvl for k in ["PROVIDO", "DESPROVIDO", "MANTIDA", "MANUTENÇÃO", "REFORMADA", "REFORMA", "CONFIRMAÇÃO", "CONHECIDO", "EXTINTO"])
             if not has_outcome:
                 issues.append(("AVISO", "NIVEL_FINAL_SEM_RESULTADO", 
                     f"O último nível da verbetação ('{levels[-1]}') não expressa o resultado do julgamento.",
